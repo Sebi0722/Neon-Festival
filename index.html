@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="author" content="Gordan Sebastian">
+	<meta name="keywords" content="Neon Festival, festival muzică electronică, 16-18 iulie 2027, bilete, DJ, Kaelen">
+	<meta name="description"
+		content="Neon Festival (16–18 iulie 2027): concerte live, seturi de DJ, lumini și bilete disponibile online.">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+	<title>Neon Festival</title>
+	<style>
+		body {
+			background-color: #1A0B2E;
+			color: #FFFFFF;
+			font-family: Arial;
+		}
+
+		h1 img {
+			padding-right: 10px;
+			padding-top: 0px;
+			padding-bottom: 5px;
+			width: 50px;
+		}
+
+		.row {
+			align-items: center;
+		}
+
+		.row-cards {
+			align-items: stretch;
+		}
+
+		.card {
+			margin: 10px 0;
+			background-color: #1A0B2E;
+			color: #FFFFFF;
+			border: 1px solid #00F5D4;
+			padding-bottom: 20px;
+		}
+
+		.card-img-top {
+			width: 100%;
+			height: 220px;
+			object-fit: cover;
+		}
+
+		.card h3 {
+			text-align: center;
+		}
+
+		footer {
+			background-color: #FF007F;
+			padding: 10px;
+			color: #FFFFFF;
+		}
+
+		footer img {
+			padding-right: 10px;
+			padding-top: 0px;
+			padding-bottom: 5px;
+			width: 40px;
+		}
+
+		a:hover {
+			text-decoration: underline;
+		}
+
+		a {
+			text-decoration: none;
+		}
+
+		header {
+			background-color: #FF007F;
+			padding: 0px;
+			color: #FFFFFF;
+		}
+
+		header a {
+			text-decoration: none;
+			color: #FFFFFF;
+		}
+
+		.ratio img {
+			object-fit: cover;
+		}
+
+		.container-fluid {
+			font-weight: bold;
+		}
+
+		h2 {
+			color: #00F5D4;
+		}
+
+		.accordion-item {
+			background-color: #1A0B2E;
+			color: #FFFFFF;
+		}
+
+		.accordion-button {
+			color: #FFFFFF;
+			background-color: #1A0B2E;
+		}
+
+		.alert {
+			background-color: rgba(175, 0, 0, 0.594);
+			color: #FFFFFF;
+		}
+
+		.alert a {
+			color: #00F5D4;
+		}
+
+		.padding {
+			padding-top: 50px;
+		}
+
+		.list-group-item {
+			background-color: #FF007F;
+			color: #FFFFFF;
+		}
+
+		footer a {
+			text-decoration: none;
+			color: #FFFFFF;
+		}
+
+		.social-media-logo img {
+			width: 32px;
+			height: 32px;
+			object-fit: contain;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="sticky-top" data-bs-theme="dark">
+		<header>
+			<nav class="navbar navbar-expand-lg container">
+				<div class="container-fluid">
+					<h1 class="mb-0">
+						<a class="navbar-brand text-white d-inline-flex align-items-center" href="index.html">
+							<img src="logo.png" alt="logo Neon Festival">
+							Neon Festival
+						</a>
+					</h1>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+						data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+						aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNavDropdown">
+						<ul class="navbar-nav ms-auto gap-2 gap-lg-3 mt-2 mt-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active text-white" aria-current="page"
+									href="#despre-neon-festival">Despre Neon Festival</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="#zilele-festivalului">Zilele Festivalului</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="#bilete">Bilete</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="#galerie">Galerie</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		</header>
+	</div>
+	<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+		<div class="carousel-inner">
+			<div class="carousel-item active ratio ratio-21x9">
+				<img src="slider/festival.jpg" class="d-block w-100" alt="persoane la festival">
+			</div>
+			<div class="carousel-item ratio ratio-21x9">
+				<img src="slider/audience2.jpg" class="d-block w-100" alt="spectacol de lumini la un concert">
+			</div>
+			<div class="carousel-item ratio ratio-21x9">
+				<img src="slider/audience.jpg" class="d-block w-100" alt="mulți oameni la concert">
+			</div>
+			<div class="carousel-item ratio ratio-21x9">
+				<img src="slider/artist-dj1.jpg" class="d-block w-100" alt="dj care mixează">
+			</div>
+			<div class="carousel-item ratio ratio-21x9">
+				<img src="slider/artist-dj2.jpg" class="d-block w-100" alt="setup-ul dj-ului">
+			</div>
+		</div>
+		<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+			data-bs-slide="prev">
+			<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Previous</span>
+		</button>
+		<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+			data-bs-slide="next">
+			<span class="carousel-control-next-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Next</span>
+		</button>
+	</div>
+
+	<p class="container mt-5">Bine ai venit la Neon Festival (16–18 iulie 2027) — trei seri de muzică electronică, seturi de DJ și lumini vibrante până târziu în noapte.</p>
+	<div class="container">
+		<div id="despre-neon-festival">
+			<h2>Despre Neon Festival</h2>
+			<div class="row">
+				<div class="accordion col-12 col-lg-8" id="accordionExample">
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button" type="button" data-bs-toggle="collapse"
+								data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+								Program
+							</button>
+						</h2>
+						<div id="collapseOne" class="accordion-collapse collapse show"
+							data-bs-parent="#accordionExample">
+							<div class="accordion-body">
+								Neon Festival se desfășoară pe parcursul a trei seri consecutive, între 16 și 18 iulie
+								2027, de vineri până duminică. Accesul în perimetrul festivalului începe în fiecare zi
+								de la ora 18:00, oferindu-ți timp să intri în ritm, să explorezi zonele de relaxare și
+								să te bucuri de primele selecții muzicale pe lumină naturală sau în amurg. Odată cu
+								lăsarea întunericului, scenele prind viață pe deplin, iar concertele live, show-urile de
+								lumini și seturile de DJ țin energia sus până târziu în noapte, spre primele ore ale
+								dimineții.
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+								data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+								Mâncare
+							</button>
+						</h2>
+						<div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+							<div class="accordion-body">
+								În zona de food court te așteaptă o selecție variată de preparate calde de street food,
+								opțiuni vegetariene și vegane, burgeri, gustări rapide și deserturi, alături de băuturi
+								răcoritoare și mocktail-uri pentru pauzele dintre seturi. Totul este gândit să fie rapid
+								și accesibil, astfel încât să îți reîncarci bateriile fără să pierzi atmosfera de pe
+								scene sau momentele tale preferate din program.
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+								data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+								Artiști
+							</button>
+						</h2>
+						<div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+							<div class="accordion-body">
+								Line-up-ul reunește artiști locali și invitați internaționali din zona de muzică
+								electronică, pop, hip-hop și alternative, alături de DJ-i care mențin pulsul ridicat de
+								la o seară la alta. Fiecare zi propune o direcție sonoră distinctă și o combinație
+								proaspătă de stiluri, tranziții fluide și momente live memorabile, culminând cu
+								headlinerii serii și cu o conexiune directă între scenă și public.
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-lg-4 padding">
+					<img class="img-fluid w-100 rounded" src="musician--1.jpg" alt="artist care cântă pe scenă">
+				</div>
+			</div>
+		</div>
+		<div class="padding" id="zilele-festivalului">
+			<h2>Zilele festivalului</h2>
+			<p>Între 16 și 18 iulie 2027, de vineri până duminică, fiecare seară de la Neon Festival are propria
+				personalitate
+				muzicală și un alt DJ în prim-plan. De la ritmuri mai relaxate la început de weekend până la explozia
+				finală
+				de
+				duminică seara, programul este gândit să crească de la o zi la alta.</p>
+			<div class="row row-cards g-3">
+				<div class="col-12 col-lg-4">
+					<div class="card h-100">
+						<img src="cards/audience3.jpg" class="card-img-top" alt="persoane care se distrează la concert">
+						<div class="card-body">
+							<h3 class="card-title">Ziua 1<span class="badge rounded-pill text-bg-success ms-2">Opening
+									night</span></h3>
+							<p class="card-text">Deschidem Neon Festival vineri, 16 iulie 2027, pe ritmuri de Deep House
+								și Melodic Techno, alături de DJ Mara. Prima seară aduce un vibe cald, hipnotic și plin
+								de groove, cu tranziții line, bass profund și lumini neon discrete care te introduc
+								treptat în atmosfera de noapte.</p>
+						</div>
+						<ul class="list-group list-group-flush">
+							<li class="list-group-item">16 iulie 2027</li>
+							<li class="list-group-item">DJ Mara</li>
+							<li class="list-group-item">Early Bird: 150 lei</li>
+						</ul>
+
+					</div>
+				</div>
+				<div class="col-12 col-lg-4">
+					<div class="card h-100">
+						<img src="cards/mic.jpg" class="card-img-top" alt="un microfon la un concert">
+						<div class="card-body">
+							<h3 class="card-title">Ziua 2<span class="badge rounded-pill text-bg-warning ms-2">High
+									voltage</span></h3>
+							<p class="card-text">Sâmbătă, 17 iulie 2027, urcăm pulsul și energia la maximum pe ritmuri
+								de Drum & Bass și Electronic Bass, cu DJ Alex Vane la pupitru. Ne așteaptă un set rapid,
+								cu drop-uri puternice, schimbări de tempo și efecte vizuale intense pentru cei care vor
+								să danseze fără oprire.</p>
+						</div>
+						<ul class="list-group list-group-flush">
+							<li class="list-group-item">17 iulie 2027</li>
+							<li class="list-group-item">DJ Alex Vane</li>
+							<li class="list-group-item">Early Bird: 180 lei</li>
+						</ul>
+
+					</div>
+				</div>
+				<div class="col-12 col-lg-4">
+					<div class="card h-100">
+						<img src="cards/pexels-photo-342520.jpeg" class="card-img-top"
+							alt="persoane care se distrează pe întuneric">
+						<div class="card-body">
+							<h3 class="card-title">Ziua 3<span class="badge rounded-pill text-bg-danger ms-2">Main
+									event</span></h3>
+							<p class="card-text">Cea mai tare zi a Neon Festival are loc duminică, 18 iulie 2027, când
+								închidem weekendul în forță cu Peak-Time Techno și Progressive Electronic, avându-l
+								invitat pe Kaelen, headliner-ul principal al festivalului. Este seara cu cel mai mare
+								impact, cu sunet la capacitate maximă, jocuri de lumini spectaculoase și energie până
+								spre dimineață.</p>
+						</div>
+						<ul class="list-group list-group-flush">
+							<li class="list-group-item">18 iulie 2027</li>
+							<li class="list-group-item">Kaelen</li>
+							<li class="list-group-item">Early Bird: 230 lei</li>
+						</ul>
+
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="row padding" id="bilete">
+			<h2>Bilete</h2>
+			<div class="col-12 mb-3">
+				<div class="progress" role="progressbar" aria-label="Bilete vândute" aria-valuenow="80"
+					aria-valuemin="0" aria-valuemax="100">
+					<div class="progress-bar text-bg-danger fw-bold" style="width: 80%">BILETE VÂNDUTE (80%)</div>
+				</div>
+			</div>
+			<div class="col-12 col-lg-5">
+				<p>Biletele pentru Neon Festival (16–18 iulie 2027) pot fi achiziționate online de pe platformele
+					oficiale
+					parteneri
+					(iaBilet, LiveTickets și Eventim), dar și direct de la intrarea în festival, în limita locurilor
+					disponibile. În
+					acest moment este activă etapa Early Bird, cu cele mai mici tarife ale ediției — pe măsură ce ne
+					apropiem de
+					eveniment, prețurile vor crește treptat în etapele următoare, iar în ultima săptămână vor ajunge la
+					nivelul
+					maxim.</p>
+				<h3>Prețuri bilete — Etapa Early Bird (disponibilă acum)</h3>
+				<ul>
+					<li>Ziua 1 — Vineri (16 iulie 2027): 150 lei</li>
+					<li>Ziua 2 — Sâmbătă (17 iulie 2027): 180 lei</li>
+					<li>Ziua 3 — Duminică (18 iulie 2027 — Ziua principală cu Kaelen): 230 lei</li>
+					<li>Abonament complet (toate cele 3 zile): 420 lei</li>
+				</ul>
+			</div>
+			<div class="col-12 col-lg-3"><img src="concert.jpg" class="img-fluid w-100 rounded"
+					alt="un fan care cântă alături de artist"></div>
+			<div class="col-12 col-lg-4">
+				<h3>Evoluția prețurilor</h3>
+				<ul>
+					<li>Etapa Standard : biletele de o zi vor urca la 190 lei (vineri), 230 lei (sâmbătă) și 290 lei
+						(duminică),
+						iar abonamentul de 3 zile va ajunge la 540 lei.</li>
+					<li>Ultima săptămână & la intrare: tarifele vor crește semnificativ — 260 lei (vineri), 310 lei
+						(sâmbătă),
+						390 lei (duminică — cea mai scumpă zi), iar abonamentul pentru toate cele 3 zile va costa 720
+						lei.
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="alert alert-danger" role="alert">
+			Prinde-ți biletul sau abonamentul chiar acum, cât mai sunt valabile prețurile Early Bird avantajoase,
+			înainte
+			ca prețurile să urce: <a href="https://www.iabilet.ro/" target="_blank" class="alert-link">iaBilet</a>, <a
+				href="https://www.livetickets.ro/" target="_blank" class="alert-link">LiveTickets</a>, <a
+				href="https://www.eventim.ro/" target="_blank" class="alert-link">Eventim.</a>
+		</div>
+		<div class="padding" id="galerie">
+			<h2>Galerie</h2>
+			<div class="row g-3">
+
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="slider/festival.jpg" class="rounded" alt="persoane la festival">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="slider/audience2.jpg" class="rounded" alt="spectacol de lumini la un concert">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="slider/audience.jpg" class="rounded" alt="mulți oameni la concert">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="slider/artist-dj1.jpg" class="rounded" alt="dj care mixează">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="slider/artist-dj2.jpg" class="rounded" alt="setup-ul dj-ului">
+					</div>
+				</div>
+
+
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="musician--1.jpg" class="rounded" alt="artist care cântă pe scenă">
+					</div>
+				</div>
+
+
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="cards/audience3.jpg" class="rounded" alt="persoane care se distrează la concert">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="cards/mic.jpg" class="rounded" alt="un microfon la un concert">
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="cards/pexels-photo-342520.jpeg" class="rounded"
+							alt="persoane care se distrează pe întuneric">
+					</div>
+				</div>
+
+
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="concert.jpg" class="rounded" alt="un fan care cântă alături de artist">
+					</div>
+				</div>
+
+
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="ratio ratio-4x3">
+						<img src="logo.png" class="rounded p-3" style="object-fit: contain; background-color: #141414;"
+							alt="logo Neon Festival">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<footer>
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-12 col-md-4">
+					<a class="text-white" href="index.html"><img src="logo.png" alt="logo Neon Festival"> Neon Festival</a>
+					<p class="mb-0 mt-1">&copy; 2027 Neon Festival. Toate drepturile rezervate.</p>
+				</div>
+
+				<div class="col-12 col-md-4">
+					<p class="mb-1"><strong>Contact:</strong> <a class="text-white"
+							href="mailto:contact@neonfestival.ro">contact@neonfestival.ro</a></p>
+					<p class="mb-0"><strong>Telefon:</strong> <a class="text-white" href="tel:40752692141">+40 752 692 141</a></p>
+				</div>
+
+				<div class="col-12 col-md-4 text-md-end social-media-logo">
+					<a href="https://www.instagram.com/" target="_blank" class="me-3">
+						<img src="instagram.png" alt="Instagram Neon Festival">
+					</a>
+					<a href="https://www.tiktok.com/" target="_blank" class="me-3">
+						<img src="tik-tok.png" alt="TikTok Neon Festival">
+					</a>
+					<a href="https://twitter.com/" target="_blank">
+						<img src="twitter.png" alt="Twitter Neon Festival">
+					</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+		crossorigin="anonymous"></script>
+</body>
+
+</html>
